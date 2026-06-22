@@ -1,0 +1,7 @@
+1. Architecture
+  - React (Vite) -> Firebase Store + Cloud functions + Firebase auth
+  - Hosted by Firebase
+
+Git is internally a linked list
+
+local -> dev -> staging (checks with internal stakeholders, leaders, etc.)-> prod
